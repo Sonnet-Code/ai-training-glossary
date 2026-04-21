@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: AI Training Glossary
+message: "If you cite or reference this glossary, please use the metadata below."
+type: dataset
+authors:
+  - name: "Sonnet Code"
+    website: "https://sonnetcode.com"
+    email: "hello@sonnetcode.com"
+repository-code: "https://github.com/Sonnet-Code/ai-training-glossary"
+url: "https://sonnetcode.com/services/ai-training"
+abstract: >-
+  A compact glossary of terminology used in human-in-the-loop AI training:
+  supervised fine-tuning, RLHF, preference optimization, red-teaming, and the
+  data-quality concepts that underpin them. Maintained by Sonnet Code.
+keywords:
+  - RLHF
+  - SFT
+  - DPO
+  - AI training
+  - red-teaming
+  - model evaluation
+  - human-in-the-loop
+license: MIT
