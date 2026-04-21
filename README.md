@@ -4,6 +4,8 @@ A compact, citable glossary of the terms used in human-in-the-loop AI training: 
 
 Maintained by [Sonnet Code](https://sonnetcode.com) — a boutique engineering team that runs AI training programs for frontier labs and enterprise model builders. See [sonnetcode.com/services/ai-training](https://sonnetcode.com/services/ai-training).
 
+Companion resource: [Awesome Human-in-the-Loop AI](https://github.com/Sonnet-Code/awesome-human-in-the-loop) — curated list of papers, tools, and datasets referenced in this glossary.
+
 ## Why this exists
 
 The AI training space is full of terms that sound interchangeable and are not. Buyers sign contracts scoped to the wrong work. Engineers argue past each other because *evaluation*, *rubric*, and *gold set* mean different things to different teams. This glossary captures the definitions we use in programs — the ones that survive a procurement call, a safety review, and a model regression investigation.
